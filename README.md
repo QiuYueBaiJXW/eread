@@ -48,8 +48,7 @@ docker compose up -d
 
 ### iOS 客户端
 
-原生客户端已上架[外区 App Store]
-(https://apps.apple.com/us/app/%E6%9C%89%E7%9B%8A%E9%98%85%E8%AF%BB/id6836109709?l=zh-Hans-CN)国区App store暂不考虑上架。
+原生客户端已上架外区 [App Store](https://apps.apple.com/us/app/%E6%9C%89%E7%9B%8A%E9%98%85%E8%AF%BB/id6836109709?l=zh-Hans-CN)，国区暂不考虑上架。
 
 ## 说明
 
