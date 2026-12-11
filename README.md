@@ -13,10 +13,10 @@ NAS 私人电子书库，手机和网页都能读。
 ### 飞牛 fnOS（FPK）
 
 - 在飞牛应用商店内搜索有益阅读，下载安装。
-- 仅支持 ARM64 机型；x86 机型请用 Docker 版。
+- ARM64 与 x86 机型通用，同一个安装包。
 - 安装后在飞牛桌面打开，或访问 `https://你的域名/app/eread`，用飞牛账号登录，无需另外设密码。
 
-或在 [Releases](https://github.com/QiuYueBaiJXW/eread/releases) 里下载 `eread-4.0.6-arm64.fpk`，飞牛应用中心 → 手动安装 → 上传安装。
+或在 [Releases](https://github.com/QiuYueBaiJXW/eread/releases) 里下载 `eread-4.0.7.fpk`，飞牛应用中心 → 手动安装 → 上传安装。
 
 ### Docker（任何 NAS / 服务器 / 云主机都能用）
 
@@ -48,7 +48,7 @@ docker compose up -d
 
 ### iOS 客户端
 
-原生客户端已上架外区 [App Store](https://apps.apple.com/us/app/%E6%9C%89%E7%9B%8A%E9%98%85%E8%AF%BB/id6836109709?l=zh-Hans-CN)，国区暂不考虑上架。
+原生客户端已上架外区 [App Store](https://apps.apple.com/us/app/%E6%9C%89%E7%9B%8A%E9%98%85%E8%AF%BB/id6836109709?l=zh-Hans-CN)，国区暂未上架，需用外区 Apple ID 下载。下载后购买终身会员时，可切换回国区 Apple ID 付款，用人民币结算。
 
 ## 说明
 
