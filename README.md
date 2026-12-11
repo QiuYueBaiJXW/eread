@@ -54,3 +54,13 @@ docker compose up -d
 
 - 服务端免费；iOS 客户端基础功能免费，会员功能收费。
 - 本仓库仅为分发页，不含源码。
+
+## 捐赠支持
+
+如果有益阅读对你有帮助，欢迎扫码支持一下，感谢。
+
+<p align="center">
+  <img src="assets/donate-alipay.jpg" alt="支付宝" width="240">
+  &nbsp;&nbsp;
+  <img src="assets/donate-wechat.jpg" alt="微信支付" width="240">
+</p>
