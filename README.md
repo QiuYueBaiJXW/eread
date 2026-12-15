@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="有益阅读 Logo" width="160">
+</p>
+
 # 有益阅读（eread）
 
 NAS 私人电子书库，手机和网页都能读。
@@ -63,4 +67,12 @@ docker compose up -d
   <img src="assets/donate-alipay.jpg" alt="支付宝" width="240">
   &nbsp;&nbsp;
   <img src="assets/donate-wechat.jpg" alt="微信支付" width="240">
+</p>
+
+## 交流群
+
+欢迎加入有益阅读交流群，QQ 群号：1058131127。
+
+<p align="center">
+  <img src="assets/qq-group.jpg" alt="有益阅读交流群 QQ 二维码" width="320">
 </p>
