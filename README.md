@@ -20,7 +20,7 @@ NAS 私人电子书库，手机和网页都能读。
 - ARM64 与 x86 机型通用，同一个安装包。
 - 安装后在飞牛桌面打开，或访问 `https://你的域名/app/eread`，用飞牛账号登录，无需另外设密码。
 
-或在 [Releases](https://github.com/QiuYueBaiJXW/eread/releases) 里下载 `eread-4.0.7.fpk`，飞牛应用中心 → 手动安装 → 上传安装。
+或在 [Releases](https://github.com/QiuYueBaiJXW/eread/releases) 里下载 `eread-4.0.8.fpk`，飞牛应用中心 → 手动安装 → 上传安装。
 
 ### Docker（任何 NAS / 服务器 / 云主机都能用）
 
